@@ -1,0 +1,57 @@
+QUOTE WIDGET - COMO USARLO
+==========================
+
+ABRIR
+-----
+Doble clic en "Quote Widget.exe". La tarjeta aparece arriba a la derecha.
+Antes, deja el .exe en una carpeta definitiva (por ejemplo
+C:\Users\TU-USUARIO\Quote Widget). Si despues lo cambias de lugar, abrelo una vez
+desde su nueva carpeta.
+
+La primera vez Windows puede mostrar "Windows protegio su PC", porque el
+programa no esta firmado (firmar cuesta dinero cada ano). Pulsa
+"Mas informacion" y luego "Ejecutar de todas formas". Solo pasa una vez.
+
+EL WIDGET
+---------
+- Arrastra la tarjeta con el mouse para moverla; se acuerda donde la dejaste.
+- Al pasar el mouse aparecen los botones: anterior, pausa, siguiente y el lapiz
+  (administrar quotes).
+- Doble clic: siguiente quote. Clic derecho: menu. Teclado: flechas y barra
+  espaciadora (pausa).
+- La quote cambia sola cada 30 minutos (se puede cambiar de 5 segundos a dias).
+
+ADMINISTRAR QUOTES (lapiz, o clic derecho > Administrar quotes)
+---------------------------------------------------------------
+- Agregar, editar, eliminar y buscar quotes. El boton de "play" de cada quote la
+  muestra ahora mismo en el widget.
+- Ajustes: titulo, cada cuanto cambia, aleatorio o en orden, tamano del widget,
+  opacidad, siempre visible e "Iniciar con Windows".
+- Importar / exportar: archivos .json o .txt (una quote por linea, con el
+  formato  texto | autor ). Tambien puedes arrastrar el archivo a la ventana.
+
+ICONO JUNTO AL RELOJ
+--------------------
+Si BUILD-INFO.txt dice "SI": clic izquierdo muestra u oculta el widget y clic
+derecho abre un menu (siguiente, pausa, administrar, salir...).
+Si dice "NO": para cerrar el widget usa clic derecho sobre la tarjeta > Salir.
+
+SI EL WIDGET QUEDA FUERA DE LA PANTALLA
+---------------------------------------
+Vuelve a abrir "Quote Widget.exe": lo trae al centro de la pantalla.
+
+DONDE SE GUARDAN TUS QUOTES
+---------------------------
+En  %APPDATA%\Quote Widget\quotes.json
+(escribe eso en la barra de direcciones del Explorador). Copia ese archivo si
+quieres un respaldo. Es el mismo lugar que usaba la version anterior, asi que
+tus quotes se conservan.
+
+DESINSTALAR
+-----------
+1. Cierra el widget (clic derecho > Salir).
+2. Si activaste "Iniciar con Windows", desactivalo antes en Ajustes
+   (o en Configuracion de Windows > Aplicaciones > Inicio).
+3. Borra "Quote Widget.exe". Si quieres borrar tambien tus quotes, borra la
+   carpeta %APPDATA%\Quote Widget.
+No instala nada mas en tu PC.

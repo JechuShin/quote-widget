@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "settings": {
+    "title": "Quote of the Day",
+    "intervalSec": 1800,
+    "mode": "random",
+    "size": "m",
+    "opacity": 1,
+    "alwaysOnTop": true,
+    "startWithWindows": false
+  },
+  "quotes": [
+    {
+      "id": "6c5ae6903a39",
+      "text": "Well done is better than well said.",
+      "author": "Benjamin Franklin"
+    },
+    {
+      "id": "2ce177075c6e",
+      "text": "We are what we repeatedly do. Excellence, then, is not an act, but a habit.",
+      "author": "Will Durant"
+    },
+    {
+      "id": "dfb991088ad4",
+      "text": "The only way to do great work is to love what you do.",
+      "author": "Steve Jobs"
+    },
+    {
+      "id": "76ac2374f619",
+      "text": "Stay hungry. Stay foolish.",
+      "author": "Steve Jobs"
+    },
+    {
+      "id": "a1b477fd33e9",
+      "text": "The best way to predict the future is to invent it.",
+      "author": "Alan Kay"
+    },
+    {
+      "id": "2c3cb959936b",
+      "text": "Talk is cheap. Show me the code.",
+      "author": "Linus Torvalds"
+    },
+    {
+      "id": "691e5518e6b7",
+      "text": "Imagination is more important than knowledge.",
+      "author": "Albert Einstein"
+    },
+    {
+      "id": "b83f1a0698d8",
+      "text": "The only thing we have to fear is fear itself.",
+      "author": "Franklin D. Roosevelt"
+    },
+    {
+      "id": "bcb5c36f5050",
+      "text": "What you do speaks so loudly that I cannot hear what you say.",
+      "author": "Ralph Waldo Emerson"
+    },
+    {
+      "id": "25d4f9f97395",
+      "text": "It is not that we have a short time to live, but that we waste a lot of it.",
+      "author": "Séneca"
+    },
+    {
+      "id": "cac3484c3259",
+      "text": "The impediment to action advances action. What stands in the way becomes the way.",
+      "author": "Marco Aurelio"
+    },
+    {
+      "id": "1f414e4430b3",
+      "text": "Failure is simply the opportunity to begin again, this time more intelligently.",
+      "author": "Henry Ford"
+    },
+    {
+      "id": "c3c7a1a103d3",
+      "text": "Perseverance is not a long race; it is many short races one after the other.",
+      "author": "Walter Elliot"
+    },
+    {
+      "id": "191f17891b08",
+      "text": "El que tiene un porqué para vivir puede soportar casi cualquier cómo.",
+      "author": "Friedrich Nietzsche"
+    },
+    {
+      "id": "9219f21e8a17",
+      "text": "Lo que no me mata, me hace más fuerte.",
+      "author": "Friedrich Nietzsche"
+    },
+    {
+      "id": "ca841a10aa69",
+      "text": "Una vida no examinada no merece ser vivida.",
+      "author": "Sócrates"
+    },
+    {
+      "id": "510f3f7c5be3",
+      "text": "Caminante, no hay camino, se hace camino al andar.",
+      "author": "Antonio Machado"
+    },
+    {
+      "id": "f9a605cdb4e9",
+      "text": "El que lee mucho y anda mucho, ve mucho y sabe mucho.",
+      "author": "Miguel de Cervantes"
+    },
+    {
+      "id": "ad8c154c4e73",
+      "text": "El camino de mil millas comienza con un solo paso.",
+      "author": "Lao Tse"
+    },
+    {
+      "id": "9f0276494e66",
+      "text": "Quien conoce a los demás es inteligente; quien se conoce a sí mismo es sabio.",
+      "author": "Lao Tse"
+    },
+    {
+      "id": "acc1a1fc91ac",
+      "text": "No son las cosas las que perturban a los hombres, sino las opiniones que tienen de ellas.",
+      "author": "Epicteto"
+    },
+    {
+      "id": "ac7bef9af278",
+      "text": "Lo esencial es invisible a los ojos.",
+      "author": "Antoine de Saint-Exupéry"
+    },
+    {
+      "id": "e50ac87e0dbd",
+      "text": "El hombre no es otra cosa que lo que él hace de sí mismo.",
+      "author": "Jean-Paul Sartre"
+    },
+    {
+      "id": "abc109bf6418",
+      "text": "No es la montaña lo que conquistamos, sino a nosotros mismos.",
+      "author": "Edmund Hillary"
+    },
+    {
+      "id": "729597ab1664",
+      "text": "La disciplina es el puente entre las metas y los logros.",
+      "author": "Jim Rohn"
+    },
+    {
+      "id": "b6d1ea05a7ce",
+      "text": "Siete veces al suelo, ocho veces de pie.",
+      "author": "Proverbio japonés"
+    }
+  ],
+  "state": {
+    "currentId": "6c5ae6903a39",
+    "lastChangeAt": 1796356286629,
+    "paused": false
+  },
+  "window": {
+    "x": 452,
+    "y": 64
+  }
+}

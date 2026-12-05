@@ -1,0 +1,32 @@
+[package]
+name = "quote-widget"
+version = "1.0.0"
+edition = "2021"
+description = "Widget de quotes para el escritorio de Windows, ligero y nativo"
+license = "MIT"
+
+[features]
+# La bandeja del sistema solo existe en Windows (ver .github/workflows/build.yml).
+tray = ["dep:tray-icon"]
+
+[dependencies]
+eframe = { version = "0.38", default-features = false, features = ["glow", "x11", "clipboard"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+fastrand = "2"
+dirs = "7"
+fd-lock = "4"
+image = { version = "0.25", default-features = false, features = ["png"] }
+
+[target.'cfg(windows)'.dependencies]
+tray-icon = { version = "0.28", optional = true, default-features = false }
+
+[build-dependencies]
+embed-resource = "3"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true
