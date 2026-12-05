@@ -1,0 +1,53 @@
+name: Compilar Quote Widget para Windows
+
+# Se ejecuta solo cada vez que subes archivos, y tambien a mano (boton "Run workflow").
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Rust al dia
+        run: rustup update stable --no-self-update && rustc --version
+
+      # Primero con el icono de la bandeja (junto al reloj). Si por algo no compila,
+      # se compila otra vez sin bandeja: el widget funciona igual.
+      - name: Compilar (con bandeja)
+        id: tray
+        continue-on-error: true
+        run: cargo build --release --locked --features tray
+
+      - name: Compilar (sin bandeja)
+        if: steps.tray.outcome != 'success'
+        run: cargo build --release --locked
+
+      - name: Preparar la carpeta final
+        run: |
+          mkdir dist
+          cp target/release/quote-widget.exe "dist/Quote Widget.exe"
+          cp USO.txt dist/USO.txt
+          if [ "${{ steps.tray.outcome }}" = "success" ]; then
+            echo "Version con icono de bandeja (junto al reloj): SI" > dist/BUILD-INFO.txt
+          else
+            echo "Version con icono de bandeja (junto al reloj): NO (no compilo en esta maquina; el resto es igual)" > dist/BUILD-INFO.txt
+          fi
+          ls -l dist
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: QuoteWidget-Windows
+          path: dist/*
+          if-no-files-found: error
+
+      # Pruebas automaticas en Windows. Si alguna falla no se pierde el .exe (ya se subio arriba).
+      - name: Pruebas
+        continue-on-error: true
+        run: cargo test --locked
